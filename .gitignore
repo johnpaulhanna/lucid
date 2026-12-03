@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+*.pdf
+.coverage
+.pytest_cache/
+lucid-data/
+test-output/
+applications.json
+profile.json
+drafts/
+resume-cache/
+resumes/
