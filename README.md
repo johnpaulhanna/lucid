@@ -21,6 +21,7 @@ python3 -m venv .venv
 
 | Enter in chat | Result |
 | --- | --- |
+| `$lucid find` | Start with the roles you’re interested in. If you’re unsure, share LinkedIn, a résumé, a portfolio, or a few interests to get role suggestions. |
 | `$lucid find software internships in New York for summer 2027` | Up to five verified openings by default, with links and brief fit notes. |
 | `$lucid check <job links>` | Availability and evidence for each link. |
 | `$lucid apply <job link>` | Review the opening and form, fill gaps from your answers, and prepare a PDF. Attach a résumé or paste profile links in the same message if useful. |

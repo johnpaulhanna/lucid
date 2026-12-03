@@ -1,6 +1,6 @@
 ---
 name: lucid
-description: Find verified internship and co-op openings, check pasted job links, or prepare a single application from a job link and optional résumé or profile links. Use to review or edit an application PDF and when the user says Submit draft followed by a Lucid draft ID.
+description: Help choose internship and co-op roles from interests, a résumé, LinkedIn, or a portfolio, then find verified openings. Also check job links, prepare or revise an application PDF, and handle Submit draft followed by a Lucid draft ID.
 ---
 
 # Lucid
@@ -9,7 +9,7 @@ Accept natural language or the commands below. Read only the reference for the a
 
 | Command | Workflow |
 | --- | --- |
-| `find <role, location, term>` | [Find and check listings](references/listings.md). |
+| `find [role, location, term]` or start without a role | [Choose a role and find listings](references/listings.md). |
 | `check <links>` | [Find and check listings](references/listings.md). |
 | `apply <job link>` | [Prepare an application](references/application.md). Accept attachments and profile links in the same message. |
 | Edit a draft or `Submit draft <ID>` | [Review and submit](references/submission.md). |

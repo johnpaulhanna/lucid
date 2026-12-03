@@ -1,4 +1,4 @@
 interface:
   display_name: "Lucid"
   short_description: "Find internships and review applications before sending"
-  default_prompt: "Use $lucid to find internships, check a listing, or prepare an application from a job link."
+  default_prompt: "Use $lucid to help me choose internship or co-op roles and find openings."
